@@ -1,0 +1,26 @@
+AI-DISCLOSURE COMMENT FOR denisr3 — paste-ready
+[Daniel: read every line and only post if each statement is true.
+Edit anything in brackets first. Post this in the contest discussion
+and also mark Cad Crowd's AI Disclosure box on the entry itself.]
+
+Hello denisr3, thank you for clarifying the AI policy. I am entering an
+original watch concept. The concept, architectural identity, geometry, and
+creative design decisions are my own.
+
+For transparency: I used an AI assistant (Muse) to help with planning,
+checking my design against the brief, and CAD modeling/scripting support —
+a parametric script that builds the editable 3D model from my design
+decisions. I am not submitting any AI-generated images: every presentation
+image in my entry is rendered directly from my own editable 3D model, and
+the editable source files (STEP/STL, both colorways, both button states)
+are included with the entry. I have marked the AI Disclosure box on my
+entry.
+
+[Daniel: add one true sentence here about sketches/design studies, e.g.
+"I have included my original sketches and intermediate design studies
+showing the concept's evolution." — only if you actually attach them.]
+
+I am also interested in the possible follow-on paid CAD development stage
+for prototyping and 3D printing, if my design is selected.
+
+Thank you for considering my entry.

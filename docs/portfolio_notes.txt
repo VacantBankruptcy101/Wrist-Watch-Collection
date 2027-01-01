@@ -1,0 +1,64 @@
+WATCH DESIGN PORTFOLIO - Daniel Fowler
+For denisr3, Cad Crowd Architecture Beyond Earth. Working titles.
+Concepts/design decisions: Daniel. AI-assisted CAD/scripting disclosed; renders from editable models; STEP files included.
+
+1. HALO TERRACE 45
+Dimensions: 45.0 mm case, ~15 mm thick, 33.6 mm ivory dial, G101 26 x 4.45 mm
+Features: Terraced case, 12 Torx screws, crystal prism + halo, Roman numerals
+The flagship concept: the case steps down in architectural terraces, twelve faceted Torx screws
+ring the bezel, and the ivory dial with applied sapphire Roman numerals sits inside a faceted
+inner crystal prism, lit by a mirrored inner bezel with halo illumination from an unseen source.
+The adjustment button sits flush with the case edge and clicks out to expose a knurled,
+interlocking twist mechanism; stepped bracelet links continue the terrace language.
+
+2. MERIDIAN DIVER 45
+Dimensions: 45.0 mm case, 15.0 mm thick, ivory dial, G101 26 x 4.45 mm, 3.5 mm crystal
+Features: Brief-compliant diver: 6 hex screws, sapphire batons, slab lugs
+The disciplined interpretation of the brief: a brushed stainless diver case with exactly six
+hex-socket bezel screws, light ivory dial, deep sapphire-blue applied baton markers and matching
+hands, one knurled winding crown without guards, and slab lugs flowing into a solid-link steel
+bracelet. No date, no logo, no decoration beyond proportion and finish - robustness first,
+architecture in the massing of case, bezel and lugs.
+
+3. HALO TERRACE 45 - EMERALD
+Dimensions: 45.0 mm case, ~15 mm thick, 33.6 mm ivory dial, G101 26 x 4.45 mm
+Features: Emerald Torx screws, neon Roman numerals, chartreuse halo
+The same terraced architecture and crystal-prism dial chamber as piece 1, in Daniel's original
+colourway: polished emerald-green faceted Torx screws, neon-green Roman numerals with chartreuse
+glow outline, and a chartreuse halo ring. Shown as its own piece because the colour identity
+changes the character completely - from quiet sapphire architecture to a luminous artifact.
+
+4. DODECA PRISM 44
+Dimensions: 44.0 mm 12-sided case, 14.0 mm thick, deep blue dial, G101 26 x 4.45 mm
+Features: 12-facet angular case and bezel, deep blue dial, stick markers
+Geometry leads: case and bezel are twelve-sided prisms, so every view catches a different facet,
+and the six hex screws sit on alternate facets. A deep sapphire-blue dial with slim silver stick
+markers and hands keeps the face calm against the angular shell; the faceted crown and angular
+bracelet links repeat the same twelve-sided language. An extraterrestrial artifact reading,
+without science-fiction decoration.
+
+5. STRATA MINIMAL 44
+Dimensions: 44.0 mm case, 12.5 mm thick, cream dial, G101 26 x 4.45 mm
+Features: Smooth stepped case, no bezel screws, thin batons, integrated bracelet
+Architecture by subtraction: smooth stepped strata rise from case to bezel with no visible bezel
+screws at all - the six case screws move to the caseback. A warm cream dial carries only thin
+baton markers and slender hands, and the bracelet is integrated into the lowest stratum so case
+and bracelet read as one continuous structure. The quietest piece in the portfolio; depth rather
+than shine.
+
+6. CUSHION OPEN-HEART 44
+Dimensions: 44 x 48 mm cushion case, 13.5 mm thick, ivory dial, G101 26 x 4.45 mm
+Features: Cushion case, open-heart aperture, Arabic numerals, leather strap
+A cushion-shaped case softens the architecture: rounded-square terraces frame a round ivory dial
+with upright Arabic numerals, and an open-heart aperture at seven-thirty reveals the balance
+wheel and jewelled movement plate beneath. Four hex screws pin the bezel corners, and a stitched
+brown leather strap replaces the bracelet - the warm, mechanical counterpoint to the steel
+pieces, still built around the same G101 movement.
+
+7. ECLIPSE MONOLITH 46
+Dimensions: 46.0 mm case, 16.0 mm thick, black dial, G101 26 x 4.45 mm
+Features: Blackened monolith case, luminous batons, 6 Torx screws, rubber strap
+The dark extreme of the family: a 46 mm blackened-steel monolith with a wide bezel pinned by six
+faceted Torx screws, a black dial carrying only luminous baton markers and hands, and a grooved
+rubber strap. Where the other pieces play with light on brushed steel, this one absorbs it - a
+silhouette first, details second, readable in the dark by lume alone.
